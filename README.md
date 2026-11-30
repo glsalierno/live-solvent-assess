@@ -99,4 +99,4 @@ Maintainer: [glsalierno](https://github.com/glsalierno).
 
 ## License
 
-MIT for this repository’s code — see [LICENSE](LICENSE). PubChem, supplier SDS sites, and HSPiP have their own terms.
+MIT for this repository's code — see [LICENSE](LICENSE). HSPiP software, CLI licenses, and `.sofx` data libraries are NOT covered by this MIT license. Obtain them separately from Hansen Solubility / HSPiP. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). PubChem and supplier SDS sites have their own terms.

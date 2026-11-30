@@ -25,10 +25,12 @@ Without editable install, set `PYTHONPATH` to the repo root:
 
 ```bash
 # Linux/macOS
-export PYTHONPATH=/path/to/live-solvent-assess
+export PYTHONPATH=<path-to-live-solvent-assess>
+```
 
-# Windows (cmd)
-set PYTHONPATH=C:\path\to\live-solvent-assess
+```bat
+REM Windows (cmd)
+set "PYTHONPATH=<path-to-live-solvent-assess>"
 ```
 
 (`scripts/run_doss_streamlit.py` sets `PYTHONPATH` to the repository root for you.)
