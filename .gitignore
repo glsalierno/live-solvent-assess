@@ -54,3 +54,7 @@ config/hspip_path.txt
 config/env.bat
 **/hspip_path.txt
 .turi-safe-chem-db/
+
+# Local configs & secrets
+config.local.*
+*.local.*
