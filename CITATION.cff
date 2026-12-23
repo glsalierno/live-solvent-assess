@@ -1,12 +1,28 @@
 cff-version: 1.2.0
-title: "Live Solvent Assess"
-message: "If you use this software, please cite it using these metadata."
+message: "If you use Live Solvent Assess, please cite it using the metadata in this file."
+title: "Live Solvent Assess: Live solvent safety and performance evaluator"
 type: software
 authors:
   - family-names: Salierno
     given-names: Gabriel
-    # TODO: add ORCID iD when available
-    affiliation: "Toxics Use Reduction Institute, University of Massachusetts Lowell"
+    orcid: "https://orcid.org/0000-0002-2903-0575"
+    affiliation: "Toxics Use Reduction Institute (TURI), University of Massachusetts Lowell"
 license: MIT
 repository-code: "https://github.com/glsalierno/live-solvent-assess"
-version: 0.1.0
+url: "https://github.com/glsalierno/live-solvent-assess"
+abstract: >-
+  Live Solvent Assess is a Streamlit tool that turns a CAS number into a
+  structured solvent safety and performance assessment. It combines PubChem
+  identity, physicochemical and GHS data with TURI hazard scores (expert scores
+  and automatic scores, labelled separately), optional supplier SDS enrichment,
+  and optional Hansen solubility parameters. Missing evidence is left blank or
+  flagged rather than invented.
+keywords:
+  - solvent assessment
+  - safer solvents
+  - TURI hazard score
+  - hazard assessment
+  - Hansen solubility parameters
+  - cheminformatics
+version: "1.0.0"
+date-released: "2026-12-23"
