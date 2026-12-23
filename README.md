@@ -7,9 +7,7 @@ Live solvent safety and performance evaluator for discovery workflows: enter a C
 
 Research software from **TURI / UMass Lowell**. This repository’s code is MIT-licensed. Third-party tools (HSPiP, vendor sites) stay optional and are not redistributed here.
 
-There is currently **no GitHub Actions workflow** in this repository, so there is no CI badge.
-
-<!-- TODO: add a Capabilities (or pytest) workflow like turi-safe-chem-db, then add that badge. -->
+[![Offline tests and lint](https://github.com/glsalierno/live-solvent-assess/actions/workflows/ci.yml/badge.svg)](https://github.com/glsalierno/live-solvent-assess/actions/workflows/ci.yml)
 
 ## What it does
 
@@ -44,7 +42,7 @@ Open http://localhost:8502
 
 The launcher sets `PYTHONPATH` to this repository’s root and runs `apps/doss_ondemand/app.py` on port 8502. If you skip `pip install -e .` and call Streamlit yourself, set `PYTHONPATH` to **this** repository’s root (not a sister checkout).
 
-Developer extras: `pip install -r requirements-dev.txt` (pytest, vulture). With the repo root on `PYTHONPATH` (or after `pip install -e .`), `pytest` runs the smoke/lookup suite (`tests/test_p2oasys_lookup.py`, `tests/test_smoke_imports.py`; 5 tests passed in this environment).
+Developer extras: `pip install -r requirements-dev.txt` (pytest, vulture). With the repo root on `PYTHONPATH` (or after `pip install -e .`), `pytest` runs the smoke/lookup suite (`tests/test_p2oasys_lookup.py`, `tests/test_smoke_imports.py`; 15 tests passed in this environment).
 
 ## Example
 
@@ -85,7 +83,7 @@ See [docs/INSTALL.md](docs/INSTALL.md) and [docs/HSPiP_CLI.md](docs/HSPiP_CLI.md
 - Fisher/TCI enrichment depends on the network and may be blocked.
 - PubChem is rate-limited.
 - This is research software, not a regulatory determination.
-- Automated tests are currently a small smoke/lookup set; there is no CI badge yet.
+- Automated tests are a small offline smoke/lookup set (run in CI on every push and pull request).
 
 ## Citation
 
