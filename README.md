@@ -2,6 +2,8 @@
 
 Live solvent safety and performance evaluator for discovery workflows: enter a CAS number and get a structured assessment (physchem, GHS/NFPA when available, TURI hazard scores, optional SDS enrichment and Hansen parameters).
 
+Landing page: [live-solvent-assess site](https://glsalierno.github.io/live-solvent-assess/) (published from `site/` once GitHub Pages is enabled).
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
