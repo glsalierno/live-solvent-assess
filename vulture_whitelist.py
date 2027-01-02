@@ -3,4 +3,4 @@
 
 # vendors/cas_to_hspip/HSPiP_CLI_v7.py is a vendored copy of the HSPiP CLI glue script;
 # its unused shutil import is left unchanged.
-shutil
+shutil  # noqa: F821, B018
